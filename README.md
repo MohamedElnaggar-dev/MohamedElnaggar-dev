@@ -1,5 +1,5 @@
 # 💫 About Me:
- 🔭 I’m currently working on Suits App <br>👯 I’m looking to collaborate on Open Source Flutter projects that focus on real-world apps and clean architecture<br>🤝 I’m looking for help with Flutter best practices, especially for large-scale and maintainable projects<br> 👨‍💻 All of my projects are available at https://github.com/elnaggar11<br> 📝 I regularly write articles on https://www.linkedin.com/in/mohamedelnaggar11/<br> 💬 Ask me about Flutter<br> 📫 How to reach me mohamedelnaggardev@gmail.com<br> 📄 Know about my experiences https://drive.google.com/file/d/1CrNpClP9vQ8a7tQWYctwPKgE3syAFWXK/view?usp=drive_link  <br>⚡ Fun fact Love Football
+👯 I’m looking to collaborate on Open Source Flutter projects that focus on real-world apps and clean architecture<br>🤝 I’m looking for help with Flutter best practices, especially for large-scale and maintainable projects<br> 👨‍💻 All of my projects are available at https://github.com/elnaggar11<br> 📝 I regularly write articles on https://www.linkedin.com/in/mohamedelnaggar11/<br> 💬 Ask me about Flutter<br> 📫 How to reach me mohamedelnaggardev@gmail.com<br> 📄 Know about my experiences https://drive.google.com/file/d/1CrNpClP9vQ8a7tQWYctwPKgE3syAFWXK/view?usp=drive_link  <br>⚡ Fun fact Love Football
 
 
 ## 🌐 Socials:
